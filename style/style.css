@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+font.open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+nav{
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 34px 120px;
+}
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 32px;
+    align-items: center;
+}
+nav .menu a{
+    font-size: 16px;
+    font-weight: 500;
+    color: #000000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav .btn{
+    background-color: #469165;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    display: flex;
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+    align-items: center;
+    cursor: pointer;
+}
+.header{
+    background-color: #FFFFFF;
+}
+
+#banner{
+    width: 100%;
+    height:  674px;
+    background-image: url(../images/bg_Header.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#banner .banner-content{
+    padding: 115px 120px;
+    text-align: center;
+}
+
+#banner .banner-content .btn2{
+    padding: 8px 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #469165;
+    background-color: #FFFFFF;
+    border-radius: 100px;
+    border: none;
+    margin-bottom: 16px;
+}
+
+#banner .banner-content h1{
+    font-size: 72px;
+    font-weight: 800;
+    color: #FFFFFF;
+     margin-bottom: 16px;
+}
+
+.coloe-green{
+    color: #30B868;
+}
+
+#banner .banner-content p{
+    font-size: 18px;
+    line-height: 24px;
+    color: #FFFFFF;
+    margin-bottom: 32px;
+}
+.lbutton-b{
+    gap: 16px;
+    margin-right: 16px;
+}
+
+#banner .banner-content .btn3{
+    background-color: #469165;
+    padding: 16px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+#banner .banner-content .btn4{
+    background-color: transparent;
+    border: 1px solid #FFFFFF;
+    padding: 16px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+#item{
+    max-width: 1600px;
+    margin: 0 auto;
+    align-items: center;
+    
+}
+.card-container{
+    width: 1360px;
+    height: 152px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.card-container h2{
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+    padding-top: 60px;
+    margin-bottom: 16px;
+}
+
+.card-container p{
+    font-size: 16px;
+    color: #627382;
+}
+
+.card-info{
+    width: 1360px;
+    display: flex;
+    margin: 0 auto;
+    text-align: center;
+    padding: 44px;
+    gap: 24px;
+}
+
+.card-box{
+    padding: 70px 24px;
+    border-radius: 5px;
+    box-shadow: 0 0 8px #0000002c;
+}
+
+.card-box img{
+    margin-bottom: 16px;
+}
+.card-box h3{
+    font-size: 24px;
+    font-weight: 600;
+    color: #001931;
+    margin-bottom: 16px;
+}
+
+.card-box p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+}
+
+#design{
+    max-width: 1600px;
+    height: 840px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    background-color: #FFFFFF;
+    border: 1px solid blue;
+}
+
+#design .image{
+    padding: 120px;
+}
+
+#design .image img{
+    width: 600px;
+    height: 600px;
+    border-radius: 12px;
+}
+
+#design .text-info{
+    width: 700px;
+    height: 396px;
+    align-items: center;
+}
+
+#design .text-info h5{
+    font-size: 16px;
+    font-weight: 600px;
+    color: #469165;
+    margin-bottom: 16px;
+}
+
+#design .text-info h2{
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+    margin-bottom: 16px;
+}
+
+#design .text-info p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+    margin-bottom: 40px;
+}
+
+#design .list-item{
+    list-style-type: none;
+}
+
+#design .list-item li{
+    font-size: 16px;
+    font-weight: 500;
+    color: #001931;
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+#design .list-item img{
+width: 20px;
+margin-right: 10px;
+}
